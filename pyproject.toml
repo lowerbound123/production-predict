@@ -1,0 +1,17 @@
+[project]
+name = "production-search"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "instructor>=1.14.3",
+    "ir-datasets>=0.5.11",
+    "langchain==0.3.27",
+    "openai>=2.14.0",
+    "orjson>=3.11.5",
+    "pandas>=2.2.3",
+    "psutil>=7.2.0",
+    "ragatouille>=0.0.9.post2",
+    "streamlit>=1.52.2",
+]
